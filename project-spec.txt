@@ -1,0 +1,101 @@
+Project: "SkillLink" – A Platform Connecting Students with Online Mentors
+
+Goal: Help students access mentors (alumni, professionals) for guidance, feedback, and academic or career support.
+
+Core Features:
+
+Registration & personalized profiles (student / mentor).
+
+Instant messaging & video calls (via WebRTC or third-party integration).
+
+Booking system for mentorship sessions.
+
+AI-powered mentor recommendations based on student profile and goals.
+
+Dashboard with analytics (time spent, sessions attended, feedback).
+
+⚙️ Tech Stack
+
+Languages:
+
+Frontend: TypeScript + React (Next.js)
+
+Backend: Node.js (Express or NestJS)
+
+Styling: TailwindCSS + shadcn/ui
+
+Mobile-friendly: Responsive design (optional PWA)
+
+Database:
+
+PostgreSQL (for student ↔ mentor relationships)
+
+ORM: Prisma
+
+Authentication & Security:
+
+JWT (JSON Web Tokens) + OAuth (Google, GitHub)
+
+AI Tools / Libraries:
+
+OpenAI API (for recommendations & content generation)
+
+LangChain (for prompt orchestration & API integration)
+
+Pinecone or Weaviate (vector database for mentor-student matching)
+
+🤖 AI Integration Plan
+1. 🧱 Code or Feature Generation
+
+Use AI (e.g., Cursor or Copilot) to:
+
+Scaffold basic CRUD endpoints (/users, /sessions, /messages).
+
+Generate React components (e.g., <MentorCard />, <SessionBookingForm />).
+
+Create initial Prisma models for User, Session, Message.
+
+2. 🧪 Testing Support
+
+AI can help:
+
+Generate unit tests with Jest for authentication and booking functions.
+
+Generate integration tests with Playwright to simulate full flows:
+
+Student registers → finds a mentor → books a session.
+
+3. 📡 Schema-Aware or API-Aware Generation
+
+AI can assist with:
+
+Generating API functions automatically based on the Prisma schema (e.g., createSession(userId, mentorId, date)).
+
+Generating API clients from OpenAPI documentation for messaging or video integrations.
+
+🔍 In-Editor / PR Review Tooling
+
+Tool chosen: Cursor (AI-first editor)
+
+Usage:
+
+Automatically generate Git commit messages.
+
+Review code in pull requests and suggest improvements.
+
+Provide live refactoring suggestions inside the editor.
+
+✍️ Prompting Strategy
+Example 1 (Testing)
+
+“Generate a Jest test suite for the bookSession function ensuring it handles:
+
+User not authenticated,
+
+Mentor unavailable,
+
+Successful booking with confirmation message.”
+
+Example 2 (API-aware)
+
+“Using the following Prisma schema for User and Session, generate Express.js CRUD endpoints with input validation using Zod.”
